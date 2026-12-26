@@ -766,7 +766,7 @@
           </a>
           <a
             v-if="!isSubsite && githubUrl"
-            :href="githubUrl"
+            href="https://github.com/Jia-daiyu"
             target="_blank"
             rel="noopener noreferrer"
             class="inline-flex min-h-11 items-center rounded-sm px-1 text-xs text-muted transition-colors hover:text-highlighted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary sm:min-h-0"
